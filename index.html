@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Uma lista simples para organizar suas tarefas do dia."
+    />
+    <title>Minha lista de tarefas</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">ORGANIZE SEU DIA</p>
+          <h1>Minha lista de tarefas</h1>
+          <p class="page-description">
+            Um passo de cada vez. Adicione suas tarefas e acompanhe seu progresso.
+          </p>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+          Modo escuro
+        </button>
+      </header>
+
+      <section class="card task-form-card" aria-labelledby="new-task-heading">
+        <h2 id="new-task-heading">Nova tarefa</h2>
+        <form id="task-form">
+          <label for="task-input">O que você precisa fazer?</label>
+          <div class="form-controls">
+            <input
+              id="task-input"
+              name="task"
+              type="text"
+              placeholder="Ex.: estudar JavaScript"
+              autocomplete="off"
+              required
+            />
+            <button class="button button-add" type="submit">Adicionar tarefa</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card task-list-card" aria-labelledby="task-list-heading">
+        <div class="list-heading">
+          <h2 id="task-list-heading">Suas tarefas</h2>
+          <span class="task-count" id="task-count" aria-live="polite">0 tarefas</span>
+        </div>
+        <ul class="task-list" id="task-list" aria-live="polite"></ul>
+        <p class="empty-state" id="empty-state">Nenhuma tarefa por aqui. Adicione a primeira!</p>
+      </section>
+    </main>
+  </body>
+</html>
